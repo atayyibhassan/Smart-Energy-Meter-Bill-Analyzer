@@ -1,0 +1,13 @@
+Appliance,Power_kW,StartHour,EndHour,Prob_ON_per_hour
+Refrigerator,0.15,0,23,0.5
+Ceiling fans,0.2,0,23,0.6
+LED lights,0.1,18,23,0.9
+TV,0.12,18,23,0.7
+Air conditioner (day),1.2,12,16,0.25
+Air conditioner (night),1.2,22,23,0.25
+Air conditioner (late night),1.2,0,4,0.25
+Water pump,0.75,6,7,0.5
+Washing machine,0.5,9,11,0.2
+Iron,1,19,20,0.1
+Microwave,1.2,12,13,0.15
+Microwave (dinner),1.2,19,20,0.15
